@@ -53,6 +53,7 @@ Small conveniences: the "Surprise me" item in the header opens a random recipe (
 │   └── pages/              home.mjs · biye.mjs · recipe.mjs · extras.mjs
 ├── .github/workflows/pages.yml   deploys the repo to GitHub Pages on push
 ├── sitemap.xml, robots.txt, .nojekyll
+├── AGENTS.md               operating manual for coding agents working on this repo
 └── README.md
 ```
 
