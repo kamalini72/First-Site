@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kamalini72.github.io/First-Site/sitemap.xml

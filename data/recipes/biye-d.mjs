@@ -1,0 +1,70 @@
+// Biye Bari Special, part 4: the royal sweet.
+export default [
+  {
+    slug: 'rajbhog',
+    title: 'Rajbhog',
+    bengali: 'রাজভোগ',
+    category: 'biye',
+    wedding: true,
+    diet: 'veg',
+    region: 'Bengal',
+    course: 'Dessert',
+    serves: 4,
+    prepMin: 30,
+    cookMin: 40,
+    difficulty: 'Project',
+    spice: 0,
+    card: 'A grand, saffron-gold rasgulla stuffed with khoya and nuts, soaked in rose-scented syrup — the king of wedding sweets.',
+    story: 'Rajbhog literally means “the king’s share”. Larger and more lavish than a rosogolla, it hides a sweet stuffing of khoya, nuts and cardamom inside a saffron-coloured chhena ball, all soaking in a rose-scented syrup. Making it at home is a project, but the moment the first syrup-soaked spoonful melts, you will understand why it is served at the grandest weddings.',
+    weddingNote: 'The showstopper sweet of Bengali wedding feasts, often served alongside rosogolla and sandesh.',
+    ingredientGroups: [
+      {
+        title: 'For the chhena',
+        items: [
+          [2, 'litres', 'full-fat milk'],
+          [3, 'tbsp', 'lemon juice', 'mixed with 2 tbsp water'],
+          [1, 'tsp', 'fine semolina or all-purpose flour', 'optional, if the chhena is wet'],
+        ],
+      },
+      {
+        title: 'For the stuffing',
+        items: [
+          [0.25, 'cup', 'khoya', 'mawa, grated'],
+          [2, 'tbsp', 'powdered sugar'],
+          [1, 'tbsp', 'pistachios', 'finely chopped'],
+          [1, 'tbsp', 'almonds', 'finely chopped'],
+          [6, 'pcs', 'raisins'],
+          [0.25, 'tsp', 'cardamom powder'],
+          [1, 'pinch', 'saffron strands'],
+        ],
+      },
+      {
+        title: 'For the syrup',
+        items: [
+          [2, 'cups', 'sugar'],
+          [5, 'cups', 'water'],
+          [1, 'tbsp', 'milk', 'to clarify the syrup'],
+          [4, 'pcs', 'green cardamom', 'crushed'],
+          [0.5, 'tsp', 'saffron strands'],
+          [1, 'tsp', 'lemon juice'],
+          [1, 'tsp', 'rose water'],
+        ],
+      },
+    ],
+    steps: [
+      { text: 'Bring the milk to a boil in a heavy pan. Lower the heat and add the lemon-water gradually, stirring gently, until the milk curdles and the whey separates clear.' },
+      { text: 'Line a colander with muslin and strain the chhena. Rinse under cold water to remove every trace of lemon, then gather the cloth and hang it for 30 minutes to drain.' },
+      { text: 'Turn the chhena onto a plate and knead for 8–10 minutes until it is completely smooth, slightly greasy and holds together like dough. If it feels wet, knead in the semolina.' },
+      { text: 'Mix all the stuffing ingredients in a small bowl. Divide the chhena into 12 equal portions. Flatten one portion in your palm, place a pinch of stuffing in the centre, gather the edges and roll into a smooth, crack-free ball. Repeat.' },
+      { text: 'Make the syrup: combine the sugar, water, cardamom and saffron in a wide, deep pot. Bring to a boil, add the milk and skim off the scum that rises. Add the lemon juice and simmer for 5 minutes.' },
+      { text: 'Slide the stuffed balls into the boiling syrup. Cover and cook on medium-high for 20–25 minutes, gently nudging them with the back of a spoon every few minutes so they cook evenly and swell.', timer: 1500 },
+      { text: 'Check one ball: it should be spongy and light. Turn off the heat, stir in the rose water and let the rajbhog cool in the syrup for at least 2 hours before serving.' },
+    ],
+    tips: [
+      { title: 'Knead like you mean it', text: 'The smoothness of the balls depends on the kneading. Rub the chhena against the plate with the heel of your palm until it stops feeling grainy.' },
+      { title: 'Crack-free balls', text: 'Roll each ball firmly between greased palms until there are no seams or cracks. Any crack will split open in the boiling syrup.' },
+      { title: 'A wide pot and boiling syrup', text: 'The balls need room to double in size. Use a wide pot, keep the syrup at a steady boil, and do not crowd the pot.' },
+    ],
+    pairings: ['basanti-pulao', 'kosha-mangsho', 'bhapa-doi'],
+  },
+];
