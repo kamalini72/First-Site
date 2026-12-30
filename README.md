@@ -51,6 +51,7 @@ Small conveniences: the "Surprise me" item in the header opens a random recipe (
 │   ├── config.mjs          site metadata, categories, themes, page quotes
 │   ├── render.mjs          icons, motifs, cards, layout, helpers
 │   └── pages/              home.mjs · biye.mjs · recipe.mjs · extras.mjs
+├── .github/workflows/pages.yml   deploys the repo to GitHub Pages on push
 ├── sitemap.xml, robots.txt, .nojekyll
 └── README.md
 ```
@@ -92,12 +93,12 @@ You can also just open `index.html` in a browser, though `localStorage`, clipboa
 
 The site is plain static files with **relative paths**, so it works from a project subpath such as `https://kamalini72.github.io/First-Site/`.
 
-1. Push this repository to GitHub (`main` branch).
-2. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. The `.nojekyll` file tells Pages to serve the files as-is without Jekyll processing.
-4. `sitemap.xml` points search engines at the deployed URLs; `robots.txt` allows crawling and references the sitemap.
+- **Pages source:** GitHub Actions. `.github/workflows/pages.yml` checks out the repository, uploads the generated site as the Pages artifact and deploys it with `actions/deploy-pages` on every push to `main` (or manually from the Actions tab).
+- In **Settings → Pages**, the source is set to **GitHub Actions**; `https_enforced` is on.
+- `.nojekyll` is committed as well, so the files are served as-is even if the source is ever switched back to "Deploy from a branch".
+- `sitemap.xml` points search engines at the deployed URLs; `robots.txt` allows crawling and references the sitemap.
 
-No build step runs on Pages — the generated HTML in the repository is the site, so remember to run `node scripts/build.mjs` and commit the regenerated files after any content change.
+No build step runs on Pages — the generated HTML in the repository is the site, so remember to run `node scripts/build.mjs` and commit the regenerated files after any content change. The workflow then publishes the new commit automatically.
 
 ---
 
